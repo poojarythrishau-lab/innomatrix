@@ -1,0 +1,16 @@
+item_id,item_name,category,unit,unit_price,gst_percent,stock_qty
+HW001,Finolex 1.5 sq mm Copper Wire 90m,Wiring,coil,1450,18,24
+HW002,Havells 16A Modular Switch,Switches,piece,115,18,85
+HW003,Havells 32A DP MCB,Switchgear,piece,420,18,0
+HW004,Anchor Roma 5-Pin Socket 6A,Switches,piece,140,18,40
+HW005,25mm PVC Conduit Pipe 3m,Conduit,length,95,18,60
+HW006,25mm PVC Conduit Bend,Conduit,piece,18,18,120
+HW007,9W LED B22 Bulb Cool White,Lighting,piece,85,12,150
+HW008,20W LED Tube Light Batten 4ft,Lighting,piece,260,12,2
+HW009,1200mm Ceiling Fan White,Fans,piece,1650,18,11
+HW010,Brass Hose Bib Cock 15mm,Plumbing,piece,290,18,18
+HW011,1 inch UPVC Ball Valve,Plumbing,piece,210,18,0
+HW012,PTFE Thread Seal Tape,Plumbing,roll,25,18,95
+HW013,Self Tapping Pan Head Screw 25mm Pack 100,Fasteners,box,75,18,50
+HW014,6mm Nylon Wall Plug Pack 100,Fasteners,box,60,18,45
+HW015,Digital Multimeter Basic,Tools,piece,550,18,6

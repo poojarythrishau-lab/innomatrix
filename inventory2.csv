@@ -1,0 +1,51 @@
+item_id,item_name,category,unit,unit_price,gst_percent,stock_qty
+HW001,Finolex 1.5 sq mm Copper Wire 90m,Wiring,coil,1450,18,24
+HW002,Havells 16A Modular Switch,Switches,piece,115,18,85
+HW003,Havells 32A DP MCB,Switchgear,piece,420,18,0
+HW004,Anchor Roma 5-Pin Socket 6A,Switches,piece,140,18,40
+HW005,25mm PVC Conduit Pipe 3m,Conduit,length,95,18,60
+HW006,25mm PVC Conduit Bend,Conduit,piece,18,18,120
+HW007,9W LED B22 Bulb Cool White,Lighting,piece,85,12,150
+HW008,20W LED Tube Light Batten 4ft,Lighting,piece,260,12,2
+HW009,1200mm Ceiling Fan White,Fans,piece,1650,18,11
+HW010,Brass Hose Bib Cock 15mm,Plumbing,piece,290,18,18
+HW011,1 inch UPVC Ball Valve,Plumbing,piece,210,18,0
+HW012,PTFE Thread Seal Tape,Plumbing,roll,25,18,95
+HW013,Self Tapping Pan Head Screw 25mm Pack 100,Fasteners,box,75,18,50
+HW014,6mm Nylon Wall Plug Pack 100,Fasteners,box,60,18,45
+HW015,Digital Multimeter Basic,Tools,piece,550,18,6
+HW016,Finolex 2.5 sq mm Copper Wire 90m,Wiring,coil,2280,18,19
+HW017,Polycab 4.0 sq mm Copper Wire 90m,Wiring,coil,3450,18,12
+HW018,Polycab 1.0 sq mm Copper Wire 90m,Wiring,coil,1020,18,30
+HW019,Havells 6A 1-Way Modular Switch,Switches,piece,45,18,200
+HW020,Anchor Roma 16A 3-Pin Socket,Switches,piece,195,18,55
+HW021,Legrand Myrius 6A Bell Push Switch,Switches,piece,110,18,35
+HW022,GM 4-Module Modular Plate White,Switches,piece,125,18,70
+HW023,GM 8-Module Modular Plate White,Switches,piece,210,18,42
+HW024,Havells 16A SP MCB C-Curve,Switchgear,piece,215,18,48
+HW025,Schneider 63A 4-Pole Isolator,Switchgear,piece,980,18,8
+HW026,Legrand 40A 30mA RCCB DP,Switchgear,piece,2450,18,3
+HW027,8-Way SPN Distribution Board Metal,Switchgear,piece,1150,18,14
+HW028,20mm PVC Conduit Pipe 3m,Conduit,length,72,18,80
+HW029,25mm PVC Junction Box 4-Way,Conduit,piece,32,18,110
+HW030,25mm GI Saddle Clamp Pack 50,Conduit,box,140,18,25
+HW031,15W LED Surface Downlight Round,Lighting,piece,340,12,32
+HW032,50W LED Flood Light IP65 Warm White,Lighting,piece,1290,12,9
+HW033,12W LED Concealed Panel Light,Lighting,piece,245,12,64
+HW034,B22 Angle Batten Lamp Holder,Lighting,piece,35,18,140
+HW035,200mm Exhaust Fan High Speed,Fans,piece,1180,18,15
+HW036,400mm Pedestal Fan 3-Blade,Fans,piece,2350,18,4
+HW037,1 inch CPVC Pipe 3m SDR11,Plumbing,length,310,18,45
+HW038,1 inch CPVC Elbow 90 Degree,Plumbing,piece,28,18,160
+HW039,1 inch CPVC Tee Joint,Plumbing,piece,38,18,130
+HW040,CPVC Solvent Cement 118ml Tin,Plumbing,tin,145,18,28
+HW041,15mm Health Faucet Set with Hose,Plumbing,set,620,18,16
+HW042,2 inch PVC Nahani Trap with Jali,Plumbing,piece,110,18,38
+HW043,50mm Drywall Black Screw Pack 100,Fasteners,box,115,18,65
+HW044,10mm Anchor Fastener Bolt Pack 25,Fasteners,box,240,18,22
+HW045,3-inch MS Butt Hinge Pair,Hardware,pair,65,18,90
+HW046,6-inch Stainless Steel Tower Bolt,Hardware,piece,135,18,44
+HW047,PVC Electrical Insulation Tape Black,Tools,roll,20,18,250
+HW048,8-inch Combination Plier Insulated,Tools,piece,285,18,17
+HW049,Neon Line Tester Screwdriver,Tools,piece,45,18,75
+HW050,Heavy Duty Extension Board 4-Socket 5m,Electrical,piece,490,18,0
