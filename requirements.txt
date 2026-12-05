@@ -11,3 +11,4 @@ reportlab
 python-docx
 chromadb
 requests
+gTTS
